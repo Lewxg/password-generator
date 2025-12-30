@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17843731108"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17843731108');
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -28,15 +38,7 @@
       </section>
 
       <div class="ad-container">
-        <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17843731108"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-17843731108');
-</script>
+        <span class="ad-label">Anúncio</span>
         </div>
 
       <section class="box">
@@ -99,7 +101,7 @@
 
       <div class="ad-container">
         <span class="ad-label">Anúncio</span>
-         </div>
+        </div>
 
     </main>
     <script>
@@ -171,7 +173,6 @@
 
       function copy() {
         navigator.clipboard.writeText(inputEl.value)
-        // Feedback visual simples (opcional)
         const originalText = document.querySelector("#copy-2").innerText;
         document.querySelector("#copy-2").innerText = "Copiado!";
         setTimeout(() => {
@@ -199,7 +200,6 @@
       const themeToggleBtn = document.getElementById('theme-toggle');
       const body = document.body;
 
-      // Verifica preferência salva
       const currentTheme = localStorage.getItem('theme');
       if (currentTheme === 'dark') {
         body.classList.add('dark-mode');
